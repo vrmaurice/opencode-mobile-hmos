@@ -1,0 +1,17 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "OpenCode app",
+  "license": "MIT",
+  "dependencies": {
+    "core": "file:../core",
+    "server": "file:../server",
+    "media": "file:../feature/media",
+    "system": "file:../feature/system",
+    "transcript": "file:../feature/transcript",
+    "composer": "file:../feature/composer",
+    "settings": "file:../feature/settings",
+    "session": "file:../feature/session",
+    "drawer": "file:../feature/drawer"
+  }
+}

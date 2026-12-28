@@ -1,0 +1,104 @@
+{
+  "color": [
+    {
+      "name": "canvas",
+      "value": "#F8F8F8"
+    },
+    {
+      "name": "canvas_weak",
+      "value": "#EDEDED"
+    },
+    {
+      "name": "code_band",
+      "value": "#EDEDED"
+    },
+    {
+      "name": "user_bubble",
+      "value": "#E2E2E2"
+    },
+    {
+      "name": "surface_strong",
+      "value": "#D8D8D7"
+    },
+    {
+      "name": "text",
+      "value": "#171717"
+    },
+    {
+      "name": "body_text",
+      "value": "#262626"
+    },
+    {
+      "name": "text_weak",
+      "value": "#6F6F6F"
+    },
+    {
+      "name": "text_tertiary",
+      "value": "#9E9E9E"
+    },
+    {
+      "name": "border",
+      "value": "#C1C0C0"
+    },
+    {
+      "name": "accent",
+      "value": "#1C4DC2"
+    },
+    {
+      "name": "link",
+      "value": "#0040DF"
+    },
+    {
+      "name": "danger",
+      "value": "#D92D20"
+    },
+    {
+      "name": "success",
+      "value": "#03823A"
+    },
+    {
+      "name": "warning",
+      "value": "#B25E02"
+    },
+    {
+      "name": "diff_added",
+      "value": "#006B2E"
+    },
+    {
+      "name": "diff_removed",
+      "value": "#AA1D2A"
+    },
+    {
+      "name": "diff_added_fill",
+      "value": "#29007F38"
+    },
+    {
+      "name": "diff_removed_fill",
+      "value": "#24AA3337"
+    },
+    {
+      "name": "selection_fill",
+      "value": "#24171717"
+    },
+    {
+      "name": "quiet_fill",
+      "value": "#14171717"
+    },
+    {
+      "name": "send_fill",
+      "value": "#171717"
+    },
+    {
+      "name": "send_glyph",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "scrim",
+      "value": "#33000000"
+    },
+    {
+      "name": "canvas_clear",
+      "value": "#00F8F8F8"
+    }
+  ]
+}

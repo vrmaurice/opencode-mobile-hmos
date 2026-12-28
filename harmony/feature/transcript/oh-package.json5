@@ -1,0 +1,12 @@
+{
+  "name": "transcript",
+  "version": "1.0.0",
+  "description": "OpenCode transcript module",
+  "main": "Index.ets",
+  "license": "MIT",
+  "dependencies": {
+    "core": "file:../../core",
+    "server": "file:../../server",
+    "media": "file:../../feature/media"
+  }
+}

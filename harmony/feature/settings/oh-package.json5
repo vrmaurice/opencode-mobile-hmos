@@ -1,0 +1,12 @@
+{
+  "name": "settings",
+  "version": "1.0.0",
+  "description": "OpenCode settings module",
+  "main": "Index.ets",
+  "license": "MIT",
+  "dependencies": {
+    "core": "file:../../core",
+    "server": "file:../../server",
+    "system": "file:../../feature/system"
+  }
+}

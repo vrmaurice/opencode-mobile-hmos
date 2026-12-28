@@ -1,0 +1,11 @@
+{
+  "name": "media",
+  "version": "1.0.0",
+  "description": "OpenCode media module",
+  "main": "Index.ets",
+  "license": "MIT",
+  "dependencies": {
+    "core": "file:../../core",
+    "server": "file:../../server"
+  }
+}

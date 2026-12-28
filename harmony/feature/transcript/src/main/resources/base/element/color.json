@@ -1,0 +1,24 @@
+{
+  "color": [
+    {
+      "name": "syntax_keyword",
+      "value": "#C33887"
+    },
+    {
+      "name": "syntax_string",
+      "value": "#03823A"
+    },
+    {
+      "name": "syntax_number",
+      "value": "#C33887"
+    },
+    {
+      "name": "syntax_comment",
+      "value": "#5C5C5C"
+    },
+    {
+      "name": "syntax_type",
+      "value": "#5230C2"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "session",
+  "version": "1.0.0",
+  "description": "OpenCode session module",
+  "main": "Index.ets",
+  "license": "MIT",
+  "dependencies": {
+    "core": "file:../../core",
+    "server": "file:../../server",
+    "media": "file:../../feature/media",
+    "system": "file:../../feature/system",
+    "transcript": "file:../../feature/transcript",
+    "composer": "file:../../feature/composer"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "OpenCode server module",
+  "main": "Index.ets",
+  "license": "MIT",
+  "dependencies": {
+    "core": "file:../core"
+  }
+}

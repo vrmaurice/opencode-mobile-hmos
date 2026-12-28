@@ -1,11 +1,15 @@
 # OpenCode Mobile
 
+> This is a personal fork that adds an **unofficial HarmonyOS port** in [harmony/](harmony/). It is not made or
+> supported by Anomaly.
+
 The OpenCode apps for iOS and Android, the notification relay, and the packages they share.
 
 | Folder | What | Stack |
 | --- | --- | --- |
 | [ios/](ios/) | OpenCode for iOS | SwiftUI, TCA, Tuist-style `Project.swift` |
 | [android/](android/) | OpenCode for Android | Kotlin, Jetpack Compose, Gradle |
+| [harmony/](harmony/) | OpenCode for HarmonyOS, unofficial | ArkTS, ArkUI, hvigor |
 | [relay/](relay/) | Notify relay: completion callbacks to APNs and FCM | Cloudflare Worker, Bun |
 | [packages/voice-logs/](packages/voice-logs/) | Developer voice log sink | TypeScript, Worker |
 

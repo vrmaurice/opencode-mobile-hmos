@@ -5,6 +5,7 @@ work in before changing it; each keeps its own rules, specs and verification.
 
 - iOS: [ios/AGENTS.md](ios/AGENTS.md)
 - Android: [android/AGENTS.md](android/AGENTS.md) (iOS is the spec; parity map in `android/docs/parity`)
+- HarmonyOS (unofficial, this fork only): [harmony/AGENTS.md](harmony/AGENTS.md) (iOS is the spec)
 - Relay: [relay/README.md](relay/README.md)
 - Packages: `packages/*`
 

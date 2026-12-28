@@ -1,0 +1,77 @@
+{
+  "app": {
+    "signingConfigs": [],
+    "products": [
+      {
+        "name": "default",
+        "targetSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "26.0.0",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "core",
+      "srcPath": "./core"
+    },
+    {
+      "name": "server",
+      "srcPath": "./server"
+    },
+    {
+      "name": "media",
+      "srcPath": "./feature/media"
+    },
+    {
+      "name": "system",
+      "srcPath": "./feature/system"
+    },
+    {
+      "name": "transcript",
+      "srcPath": "./feature/transcript"
+    },
+    {
+      "name": "composer",
+      "srcPath": "./feature/composer"
+    },
+    {
+      "name": "settings",
+      "srcPath": "./feature/settings"
+    },
+    {
+      "name": "session",
+      "srcPath": "./feature/session"
+    },
+    {
+      "name": "drawer",
+      "srcPath": "./feature/drawer"
+    }
+  ]
+}

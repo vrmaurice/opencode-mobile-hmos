@@ -1,0 +1,8 @@
+{
+  "name": "core",
+  "version": "1.0.0",
+  "description": "OpenCode core module",
+  "main": "Index.ets",
+  "license": "MIT",
+  "dependencies": {}
+}
