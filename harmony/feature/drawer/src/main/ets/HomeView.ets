@@ -43,6 +43,9 @@ export struct HomeView {
   @Param isForeground: boolean = true;
   @Event onSettings: () => void = () => {
   };
+  /** Cancel was tapped before the server's sessions showed. */
+  @Event onCancel: () => void = () => {
+  };
   @Local home: HomeState = new HomeState(this.server);
   /** How far the card has slid, 0 to `drawerWidth`. */
   @Local slid: number = 0;
@@ -455,9 +458,23 @@ export struct HomeView {
             t('Connecting to {0}…', this.serverLabel))
             .fontSize(17)
             .fontColor($r('app.color.text_weak'))
+            .textAlign(TextAlign.Center)
+          Text(t('Cancel'))
+            .fontSize(17)
+            .fontWeight(FontWeight.Medium)
+            .fontColor($r('app.color.text'))
+            .height(Metrics.control)
+            .padding({ left: 24, right: 24 })
+            .borderRadius(Metrics.control / 2)
+            .systemMaterial(controlGlass)
+            .margin({ top: 10 })
+            .onClick(() => this.onCancel())
+            .accessibilityRole(AccessibilityRoleType.BUTTON)
+            .id('cancel-connecting')
         }
         .width('100%')
         .height('100%')
+        .padding({ left: 28, right: 28 })
         .justifyContent(FlexAlign.Center)
         .backgroundColor($r('app.color.canvas'))
       }

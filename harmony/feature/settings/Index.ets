@@ -1,6 +1,7 @@
 export {
   ConnectFailed,
   ConnectTapped,
+  ConnectionCancelled,
   Restored,
   ServerChosen,
   ServerReached,

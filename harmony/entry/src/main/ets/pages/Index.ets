@@ -5,6 +5,7 @@ import { HomeView } from 'drawer';
 import { LiveClient, OpenCodeServer } from 'server';
 import {
   Appearance,
+  ConnectionCancelled,
   ConnectTapped,
   ConnectView,
   Restored,
@@ -135,6 +136,7 @@ struct Index {
             settings: this.settings,
             serverLabel: ServersFeature.label(this.servers.current ?? server),
             isForeground: this.isForeground,
+            onCancel: () => this.store?.send(new ConnectionCancelled()),
             onSettings: () => {
               this.showsSettings = true;
             }

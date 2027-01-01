@@ -29,7 +29,7 @@ import {
   SessionFeature,
   SessionState
 } from 'session';
-import { ConnectTapped, Restored, ServersAction, ServersFeature, ServersState } from 'settings';
+import { ConnectionCancelled, ConnectTapped, Restored, ServerChosen, ServersAction, ServersFeature, ServersState } from 'settings';
 import { LiveMessage, TranscriptModel } from 'transcript';
 import { assertEqual, Suite } from '../spikes/store/TestKit';
 import { FakeServer } from './FakeServer';
@@ -309,6 +309,33 @@ export function appSuite(): Suite {
     new Store<ServersState, ServersAction>(next, new ServersFeature(new FakeServer(), settings, secrets), () => {
     }).send(new Restored());
     assertEqual([next.current?.name, next.current?.password], ['Lab', 'token-1']);
+  });
+
+  suite.it('aCancelledConnectionStaysCancelledUntilAServerIsChosen', async () => {
+    const url = 'https://abc.opentunnel.xyz';
+    const settings = new MemoryStore();
+    const secrets = new MemoryStore();
+    settings.write('servers', `[{"url":"${url}","username":"opencode"}]`);
+    settings.write('currentServer', url);
+    secrets.write(url, 'token-1');
+    const launched = (state: ServersState): Store<ServersState, ServersAction> => {
+      const store = new Store<ServersState, ServersAction>(state,
+        new ServersFeature(new FakeServer(), settings, secrets), () => {
+        });
+      store.send(new Restored());
+      return store;
+    };
+    const first = new ServersState();
+    launched(first).send(new ConnectionCancelled());
+    // Its name still arrives, and must not bring the connection back.
+    await until(() => first.servers[0].name === 'Olive Box', 'it is named');
+    assertEqual(first.current, undefined);
+    const next = new ServersState();
+    const store = launched(next);
+    assertEqual([next.current?.url, next.servers.length], [undefined, 1]);
+    store.send(new ServerChosen(url));
+    assertEqual(next.current?.password, 'token-1');
+    assertEqual(settings.read('currentServer'), url);
   });
 
   suite.it('aServerIsCalledWhatTheComputerIsCalled', async () => {

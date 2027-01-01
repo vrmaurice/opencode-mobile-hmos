@@ -78,6 +78,10 @@ export class ServerChosen extends ServersAction {
   }
 }
 
+/** Shows the saved servers, and stays there on later launches until one is chosen. */
+export class ConnectionCancelled extends ServersAction {
+}
+
 export class ServerRemoved extends ServersAction {
   readonly url: string;
 
@@ -127,6 +131,9 @@ export class ServersFeature implements Reducer<ServersState, ServersAction> {
       state.error = (action as ConnectFailed).message;
     } else if (action instanceof ServerChosen) {
       state.current = state.servers.find((server) => server.url === (action as ServerChosen).url);
+      this.save(state);
+    } else if (action instanceof ConnectionCancelled) {
+      state.current = undefined;
       this.save(state);
     } else if (action instanceof ServerRemoved) {
       const url = (action as ServerRemoved).url;
